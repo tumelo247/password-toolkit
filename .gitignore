@@ -1,0 +1,20 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor/IDE settings
+.vscode/
+.idea/
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
+
+# IMPORTANT: never upload your real generated passwords to GitHub!
+generated_passwords.txt
